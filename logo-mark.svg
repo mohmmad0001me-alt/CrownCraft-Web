@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <title>CrownCraft Web mark</title>
+  <defs>
+    <linearGradient id="cc-crown" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f9dc5c"/>
+      <stop offset="0.42" stop-color="#f0b429"/>
+      <stop offset="1" stop-color="#a86c08"/>
+    </linearGradient>
+    <linearGradient id="cc-chrome" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.3" stop-color="#dde1ea"/>
+      <stop offset="0.55" stop-color="#9399a9"/>
+      <stop offset="0.78" stop-color="#f0f3f9"/>
+      <stop offset="1" stop-color="#767d8e"/>
+    </linearGradient>
+    <linearGradient id="cc-ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b06bff"/>
+      <stop offset="0.45" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#4c1d95"/>
+    </linearGradient>
+    <filter id="cc-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- orbit ring (behind the letter) -->
+  <ellipse cx="60" cy="74" rx="53" ry="19" fill="none" stroke="url(#cc-ring)" stroke-width="6"
+           transform="rotate(-17 60 74)" opacity="0.95"/>
+  <ellipse cx="60" cy="74" rx="53" ry="19" fill="none" stroke="#c084fc" stroke-width="1.6"
+           transform="rotate(-17 60 74)" opacity="0.45"/>
+
+  <!-- chrome C: continuous arc, open mouth facing right -->
+  <g>
+    <path d="M88 48 A36 36 0 1 0 88 92"
+          fill="none" stroke="url(#cc-chrome)" stroke-width="22" stroke-linecap="butt"/>
+    <!-- top sheen -->
+    <path d="M80 45 A36 36 0 0 0 30 55"
+          fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.4"/>
+  </g>
+
+  <!-- crown -->
+  <g filter="url(#cc-glow)" opacity="0.4">
+    <path d="M28 34 L28 14 L41 23 L60 1 L79 23 L92 14 L92 34 Z" fill="url(#cc-crown)"/>
+  </g>
+  <path d="M28 34 L28 14 L41 23 L60 1 L79 23 L92 14 L92 34 Z" fill="url(#cc-crown)"/>
+  <path d="M28 34 L28 14 L41 23 L60 1 L79 23 L92 14 L92 34 Z" fill="none"
+        stroke="#ffeaa8" stroke-width="0.9" opacity="0.5"/>
+  <!-- crown base band -->
+  <path d="M26 34 L94 34 L94 28 L26 28 Z" fill="#8a5605" opacity="0.4"/>
+</svg>

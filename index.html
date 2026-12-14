@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CrownCraft Web — Crafting Digital Excellence</title>
+<meta name="description" content="CrownCraft Web — a web design and development studio. Fast, secure, responsive websites built from planning to launch.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CrownCraft Web — Crafting Digital Excellence">
+<meta property="og:description" content="A web design and development studio. Fast, secure, responsive websites, from planning to launch.">
+<meta property="og:locale" content="en_GB">
+<meta name="theme-color" content="#08080a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="loader" id="loader">
+  <img class="loader-mark" id="loaderMark" src="logo-mark.svg" alt="CrownCraft Web">
+</div>
+
+<div class="cursor-glow" id="glow"></div>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="brand">
+      <img class="brand-mark" id="brandMark" src="logo-mark.svg" alt="CrownCraft Web">
+      <span class="brand-text" id="brandText">CrownCraft Web</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#about" data-ar="نبذة" data-en="Profile">Profile</a>
+      <a href="#services" data-ar="الخدمات" data-en="Services">Services</a>
+      <a href="#work" data-ar="الأعمال" data-en="Work">Work</a>
+      <a href="#skills" data-ar="القدرات" data-en="Capabilities">Capabilities</a>
+      <a href="#process" data-ar="المنهجية" data-en="Method">Method</a>
+      <a href="#testimonials" data-ar="الشهادات" data-en="Testimonials">Testimonials</a>
+      <a href="#contact" data-ar="تواصل" data-en="Contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang-btn" id="langBtn" aria-label="Switch language">
+        <span class="lang-current">ع</span>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" data-ar="نبذة" data-en="Profile">Profile</a>
+  <a href="#services" data-ar="الخدمات" data-en="Services">Services</a>
+  <a href="#work" data-ar="الأعمال" data-en="Work">Work</a>
+  <a href="#skills" data-ar="القدرات" data-en="Capabilities">Capabilities</a>
+  <a href="#process" data-ar="المنهجية" data-en="Method">Method</a>
+  <a href="#testimonials" data-ar="الشهادات" data-en="Testimonials">Testimonials</a>
+  <a href="#contact" data-ar="تواصل" data-en="Contact">Contact</a>
+</div>
+
+<main>
+
+<!-- ============ البطل ============ -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="grid-lines"></div>
+    <div class="hero-ring hero-ring-1"></div>
+    <div class="hero-ring hero-ring-2"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <p class="hero-slogan reveal" id="heroSlogan"></p>
+
+      <div class="hero-badge reveal">
+        <span class="dot"></span>
+        <span id="heroBadge"></span>
+      </div>
+
+      <h1 class="hero-title reveal">
+        <span id="heroTitle1"></span><br>
+        <span class="grad" id="heroTitle2"></span>
+      </h1>
+
+      <p class="hero-sub reveal" id="heroSubtitle"></p>
+
+      <div class="hero-cta reveal">
+        <a href="#work" class="btn btn-primary">
+          <span id="heroCtaPrimary"></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-ghost">
+          <span id="heroCtaSecondary"></span>
+        </a>
+      </div>
+
+      <div class="hero-stats reveal" id="heroStats"></div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="code-card">
+        <div class="code-head">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="code-file">developer.php</span>
+        </div>
+        <pre class="code-body"><code><span class="c-key">&lt;?php</span>
+
+<span class="c-var">$studio</span> = [
+  <span class="c-prop">'name'</span>     =&gt; <span class="c-str">'CrownCraft Web'</span>,
+  <span class="c-prop">'promise'</span>  =&gt; <span class="c-str">'Crafting Digital Excellence'</span>,
+  <span class="c-prop">'stack'</span>    =&gt; [<span class="c-str">'HTML'</span>, <span class="c-str">'CSS'</span>, <span class="c-str">'JS'</span>, <span class="c-str">'PHP'</span>, <span class="c-str">'MySQL'</span>],
+];
+
+<span class="c-key">function</span> <span class="c-fn">buildWebsite</span>(<span class="c-var">$idea</span>) {
+  <span class="c-key">return</span> <span class="c-var">$idea</span>
+    -&gt;<span class="c-fn">design</span>()
+    -&gt;<span class="c-fn">code</span>()
+    -&gt;<span class="c-fn">test</span>()
+    -&gt;<span class="c-fn">deploy</span>();
+}</code></pre>
+        <div class="code-glow"></div>
+      </div>
+      <div class="float-chip chip-1">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        <span>100% Responsive</span>
+      </div>
+      <div class="float-chip chip-2">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+        <span>Clean Code</span>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-hint" aria-label="Scroll">
+    <span data-ar="اسحب للأسفل" data-en="Scroll">Scroll</span>
+    <div class="scroll-line"></div>
+  </a>
+</section>
+
+<!-- ============ شريط التقنيات ============ -->
+<div class="marquee">
+  <div class="marquee-track" id="marqueeTrack"></div>
+</div>
+
+<!-- ============ عني ============ -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" id="aboutEyebrow"></span>
+      <h2 id="aboutHeading"></h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <div id="aboutParagraphs"></div>
+        <ul class="about-list" id="aboutBullets"></ul>
+      </div>
+      <div class="about-side reveal">
+        <div class="info-card" id="aboutInfo"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ الخدمات ============ -->
+<section class="section section-alt" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" id="servicesEyebrow"></span>
+      <h2 id="servicesHeading"></h2>
+      <p class="section-intro" id="servicesIntro"></p>
+    </div>
+    <div class="services-grid" id="servicesGrid"></div>
+  </div>
+</section>
+
+<!-- ============ الأعمال ============ -->
+<section class="section" id="work">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" id="workEyebrow"></span>
+      <h2 id="workHeading"></h2>
+    </div>
+    <div class="work-grid" id="workGrid"></div>
+  </div>
+</section>
+
+<!-- ============ القدرات ============ -->
+<section class="section section-alt" id="skills">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" id="skillsEyebrow"></span>
+      <h2 id="skillsHeading"></h2>
+    </div>
+
+    <div class="skills-grid" id="skillsGrid"></div>
+    <div class="bars" id="skillsBars"></div>
+  </div>
+</section>
+
+<!-- ============ المنهجية ============ -->
+<section class="section" id="process">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" id="processEyebrow"></span>
+      <h2 id="processHeading"></h2>
+    </div>
+    <div class="process-grid" id="processGrid"></div>
+  </div>
+</section>
+
+<!-- ============ الشهادات ============ -->
+<section class="section section-alt" id="testimonials">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" id="testimonialsEyebrow"></span>
+      <h2 id="testimonialsHeading"></h2>
+    </div>
+    <div class="testimonials-grid" id="testimonialsGrid"></div>
+  </div>
+</section>
+
+<!-- ============ تواصل ============ -->
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="contact-box reveal">
+      <div class="contact-glow"></div>
+      <span class="eyebrow" id="contactEyebrow"></span>
+      <h2 id="contactHeading"></h2>
+      <p id="contactSubtitle"></p>
+
+      <div class="contact-actions">
+        <a class="btn btn-primary" id="contactEmailBtn" aria-label="Email CrownCraft Web">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+          <span id="contactEmailText"></span>
+        </a>
+        <a class="btn btn-ghost" id="contactWaBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.5 8.5 0 01-12.3 7.6L3 21l1.9-5.7A8.5 8.5 0 1121 11.5z"/></svg>
+          <span data-wa-label>WhatsApp</span>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img class="brand-mark" id="footerMark" src="logo-mark.svg" alt="CrownCraft Web">
+      <span class="footer-lockup">
+        <span id="footerName">CrownCraft Web</span>
+        <small class="footer-tagline" id="footerTagline">Crafting Digital Excellence</small>
+      </span>
+    </div>
+    <p class="footer-copy" id="footerCopy"></p>
+    <div class="footer-right">
+      <a href="#home" class="to-top" aria-label="Top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script src="data.js?v=20261214b"></script>
+<script src="script.js?v=20261214b"></script>
+</body>
+</html>

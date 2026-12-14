@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="cc-crown" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f9dc5c"/>
+      <stop offset="0.45" stop-color="#f0b429"/>
+      <stop offset="1" stop-color="#a86c08"/>
+    </linearGradient>
+    <linearGradient id="cc-chrome" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.32" stop-color="#dbe0ea"/>
+      <stop offset="0.58" stop-color="#949aa9"/>
+      <stop offset="0.8" stop-color="#eef2f8"/>
+      <stop offset="1" stop-color="#767d8e"/>
+    </linearGradient>
+    <linearGradient id="cc-ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b06bff"/>
+      <stop offset="0.45" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#4c1d95"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="14" fill="#0b0713"/>
+
+  <!-- orbit ring -->
+  <ellipse cx="32" cy="38" rx="26" ry="9" fill="none" stroke="url(#cc-ring)" stroke-width="3"
+           transform="rotate(-17 32 38)"/>
+
+  <!-- chrome C -->
+  <path d="M48 28 A16 16 0 1 0 48 50"
+        fill="none" stroke="url(#cc-chrome)" stroke-width="12" stroke-linecap="butt"/>
+
+  <!-- crown -->
+  <path d="M19 21 L19 9 L25 14 L32 2 L39 14 L45 9 L45 21 Z" fill="url(#cc-crown)"/>
+  <path d="M18 21 L46 21 L46 17 L18 17 Z" fill="#8a5605" opacity="0.4"/>
+</svg>
